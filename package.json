@@ -45,7 +45,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
     "@tsconfig/node22": "^22.0.7",
-    "fast-check": "^4.10.2",
+    "fast-check": "^4.11.0",
     "@types/iobroker": "npm:@iobroker/types@^7.2.3",
     "@types/node": "^22.20.7",
     "rimraf": "^6.1.4",
