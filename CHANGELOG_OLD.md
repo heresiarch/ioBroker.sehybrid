@@ -1,4 +1,9 @@
 # Older changes
+## 1.1.0 (2026-10-15)
+* jsonConfig Migration for Admin UI
+* fix Readme.md
+* fix JSDoc warnings
+
 ## 1.0.21 (2026-10-15)
 * fix GH workflow lint errors
 

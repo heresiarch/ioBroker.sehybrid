@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sehybrid",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "news": {
+      "1.1.5": {
+        "en": "bump dependencies",
+        "de": "Abhängigkeiten erhöhen",
+        "ru": "увеличение зависимостей",
+        "pt": "bump dependências",
+        "nl": "bump afhankelijkheden",
+        "fr": "bump dependencies",
+        "it": "dipendenze bump",
+        "es": "aumentar dependencias",
+        "pl": "uzależnienia od wypukłości",
+        "uk": "залежності від бумпів",
+        "zh-cn": "增加依赖关系"
+      },
       "1.1.4": {
         "en": "fix GH workflows",
         "de": "Fix GH-Workflows",
@@ -80,19 +93,6 @@
         "pl": "naprawić błędy kłaczków przepływu pracy GH",
         "uk": "виправлення помилок робочого процесу GH lint",
         "zh-cn": "修复 GH 工作流程 lint 错误"
-      },
-      "1.0.19": {
-        "en": "fix vite watch config\nfix reactive power roles\nfix energy state roles",
-        "de": "Fix Vite Watch Config\nBlindleistungsrollen\nEnergiezustandsregeln",
-        "ru": "исправить конфигурацию часов vite\nисправить роли реактивной мощности\nзафиксировать роли энергетических состояний",
-        "pt": "fix vite watch config\nfixar funções reativas\nfixar funções de energia",
-        "nl": "de configuratie van de vite watch repareren\nrollen voor reactief vermogen repareren\nrollen in de energietoestand vastleggen",
-        "fr": "fix vite watch config\nfixer les rôles réactifs\nrôles énergétiques fixes",
-        "it": "fix vite watch config\nruoli reattivi fissi\nruoli energetici fissi",
-        "es": "fix vite watch config\nfijar roles de reactiva\nfijar roles de estado",
-        "pl": "fix vite watch config\nustalić role mocy biernej\nustalić role stanu energii",
-        "uk": "виправлення конфігурації годинника vite\nфіксувати ролі реактивної потужності\nфіксувати ролі енергетичного стану",
-        "zh-cn": "修复 vite 手表配置\n修复无功功率角色\n修复能量状态角色"
       }
     },
     "titleLang": {
