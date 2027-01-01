@@ -292,5 +292,5 @@ fix: tolerate rejected meter presence read on meterless inverters
 
 ## License
 
-Copyright (c) 2026 René Meyer <heresiarch@online.de>
+Copyright (c) 2026-2027 René Meyer <heresiarch@online.de>
 see [LICENSE](LICENSE)
